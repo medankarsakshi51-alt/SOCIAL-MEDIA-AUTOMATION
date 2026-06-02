@@ -3,6 +3,7 @@ Automation promises effortless creativity… but does it deliver? This project t
 Everyone talks about automation like it’s the silver bullet for content creation. But is it really? This workflow challenges that hype. Built in n8n, it pulls tasks from Google, runs them through AI, and spits out LinkedIn posts that look polished — yet leave you wondering: is this authentic or just another machine-made illusion?
 
 
+
 🎯 What This Project Does
 This workflow, built in n8n, automates the process of creating LinkedIn posts:
 
@@ -64,3 +65,7 @@ If you use this workflow, share your experiments!
 Drop a ⭐ if you find it useful
 
 Fork it and remix your own skeptical automation project
+
+## 🧪 Testing Pull Requests
+This section was added to learn how PRs work.
+
